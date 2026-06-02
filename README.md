@@ -205,12 +205,6 @@ Backend → `http://localhost:5000` Frontend → `http://localhost:3000`
 
 ---
 
-## 📸 Screenshots to Capture (for GitHub)
-
-Save these into `docs/`: register page, login page, dashboard, add-item page, inventory list, edit-item page, low-stock alerts, expiry alerts, generated shopping list, MongoDB data (Compass/Atlas), an API test (Postman/Thunder Client), and the GitHub repo preview.
-
----
-
 ## 🎓 Learning Outcomes
 
 - Designing and building a complete MERN application end-to-end
